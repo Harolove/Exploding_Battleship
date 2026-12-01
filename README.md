@@ -1,6 +1,13 @@
 # Exploding_Battleship
 Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les capacités explosent lorsqu'un bateau est touché.
 
+# 6/10
+- Commande des composants sur Farnell
+- début des tests I2C sur nucleo L476
+
+# 20/10
+- Continuation des tests I2C sur nucleo L476
+
 # 10/11
 - Programmation de la couleurs des leds avec l'eau en bleu, bateau touché en rouge, tir loupé en vert.
 
@@ -10,7 +17,6 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 # 24/11 
 - On a réorganiser le github pour facilité la lecture du github supprimer les dossier inutiles et doublons.
 - Impression 3D de la plaque et grilles pour les leds
-
 
 # 01/12
 - Compléter le Readme pour avoir un aperçu de notre avancé
