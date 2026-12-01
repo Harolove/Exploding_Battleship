@@ -1,6 +1,8 @@
-# Exploding_Battleship
+# Exploding\_Battleship
+
 Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les capacités explosent lorsqu'un bateau est touché.
 
+<<<<<<< HEAD
 # 6/10
 - Commande des composants sur Farnell
 - début des tests I2C sur nucleo L476
@@ -21,3 +23,18 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 # 01/12
 - Compléter le Readme pour avoir un aperçu de notre avancé
 - 3D : Modification de la grille de led et du support pour correspondre a la taille de la bande led
+=======
+# 24/11 Réarrangement du github
+
+Réorganisation du GitHub, suppression des dossiers doublons et inutiles.
+
+Créations des dossiers composants pour les projets suivant :
+
+* proto-bateau
+* proto-capa
+
+Impression du proto-3D
+
+
+
+>>>>>>> 2d20e94 (Ajout du kicad V1 bateau (ya pas encore le fichier composants) et faire l'équivalent pour les capas)
