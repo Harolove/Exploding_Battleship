@@ -13,4 +13,4 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 
 
 # 01/12
-
+- Compléter le Readme pour avoir un aperçu de notre avancé
