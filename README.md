@@ -14,3 +14,4 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 
 # 01/12
 - Compléter le Readme pour avoir un aperçu de notre avancé
+- 3D : Modification de la grille de led et du support pour correspondre a la taille de la bande led
