@@ -29,16 +29,24 @@ Mettre un condensateur de 100 nF entre `VCC` et `GND` près du 74AHCT125. Sur le
 
 ## Test du plateau
 
-Les LED sont câblées en serpentin. Le point `(0, 0)` est en haut à gauche, X va vers la droite et Y vers le bas.
+Le point `(0, 0)` est en haut à gauche. X augmente vers la droite et Y vers le bas.
 
-| Case au démarrage | Couleur | Ce que ça veut dire |
-|---|---|---|
-| `(0, 2)` | Blanc | Curseur |
-| `(1, 1)` | Vert | Tir dans l’eau |
-| `(4, 3)` | Rouge | Bateau touché |
-| Autres cases | Bleu | Case non visée |
+Par défaut, on câble les LED en **serpentin**. On inverse le sens à chaque ligne. Les nombres dans le schéma correspondent aux numéros des LED, en partant de `DIN`.
 
-Quand le curseur quitte une case, elle reprend sa couleur.
+```text
+                       X →
+        0   1   2   3   4   5   6   7
+Y = 0   1   2   3   4   5   6   7   8    →
+Y = 1  16  15  14  13  12  11  10   9    ←
+Y = 2  17  18  19  20  21  22  23  24    →
+Y = 3  32  31  30  29  28  27  26  25    ←
+Y = 4  33  34  35  36  37  38  39  40    →
+Y = 5  48  47  46  45  44  43  42  41    ←
+Y = 6  49  50  51  52  53  54  55  56    →
+Y = 7  64  63  62  61  60  59  58  57    ←
+```
+
+Par exemple, le curseur démarre en `(0, 2)`, donc c’est la LED 17 qui s’allume en blanc.
 
 ## Réglages dans `src/main.c`
 
