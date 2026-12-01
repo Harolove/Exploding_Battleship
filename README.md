@@ -10,7 +10,7 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 # 24/11 
 - On a réorganiser le github pour facilité la lecture du github supprimer les dossier inutiles et doublons.
 - Impression 3D de la plaque et grilles pour les leds
-- 
+
 
 # 01/12
 
