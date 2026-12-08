@@ -16,10 +16,6 @@ Ce projet de 2A à l'ENSEA consiste à construire une bataille navale où les ca
 # 17/11 
 - Programmation du curseurs de visée en blanc au niveau des leds avec des encodeurs 
 
-# 24/11 
-- On a réorganiser le github pour facilité la lecture du github supprimer les dossier inutiles et doublons.
-- Impression 3D de la plaque et grilles pour les leds
-
 # 24/11 Réarrangement du github
 
 Réorganisation du GitHub, suppression des dossiers doublons et inutiles.
