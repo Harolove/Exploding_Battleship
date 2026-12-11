@@ -37,3 +37,5 @@ Impression du proto-3D
 >>>>>>> 2d20e94 (Ajout du kicad V1 bateau (ya pas encore le fichier composants) et faire l'équivalent pour les capas)
 # 08/12
 - il me faut la connectique plateau to bateau ca devient urgent :(
+- soudure de la bande let pour crée l'interface visuelle du joueur
+- réflexion sur le développement de la partie sécurité du projet
